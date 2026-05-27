@@ -1,0 +1,192 @@
+[
+  {
+    "id": "a1b2c3d4e5f6a7b8",
+    "name": "Ace Hotel Portland",
+    "address": "1022 SW Stark St, Portland, OR 97205",
+    "city": "Portland",
+    "coordinates": { "lat": 45.5231, "lng": -122.682 },
+    "google_rating": 4.5,
+    "price_level": 3,
+    "wifi": {
+      "score": 98,
+      "avg_speed_mbps": 512,
+      "min_speed_mbps": 480,
+      "max_speed_mbps": 540,
+      "sentiment": "excellent",
+      "sentiment_score": 0.95,
+      "signal_count": 12,
+      "use_case_tags": ["gigabit-tier", "remote-work", "reliable"]
+    }
+  },
+  {
+    "id": "b2c3d4e5f6a7b8c9",
+    "name": "The Nines Portland",
+    "address": "525 SW Morrison St, Portland, OR 97204",
+    "city": "Portland",
+    "coordinates": { "lat": 45.5189, "lng": -122.6784 },
+    "google_rating": 4.6,
+    "price_level": 4,
+    "wifi": {
+      "score": 94,
+      "avg_speed_mbps": 380,
+      "min_speed_mbps": 320,
+      "max_speed_mbps": 440,
+      "sentiment": "excellent",
+      "sentiment_score": 0.9,
+      "signal_count": 9,
+      "use_case_tags": ["gigabit-tier", "remote-work", "reliable"]
+    }
+  },
+  {
+    "id": "c3d4e5f6a7b8c9d0",
+    "name": "Hotel deLuxe",
+    "address": "729 SW 15th Ave, Portland, OR 97205",
+    "city": "Portland",
+    "coordinates": { "lat": 45.5215, "lng": -122.6896 },
+    "google_rating": 4.3,
+    "price_level": 3,
+    "wifi": {
+      "score": 88,
+      "avg_speed_mbps": 280,
+      "min_speed_mbps": 240,
+      "max_speed_mbps": 310,
+      "sentiment": "excellent",
+      "sentiment_score": 0.85,
+      "signal_count": 7,
+      "use_case_tags": ["remote-work", "reliable"]
+    }
+  },
+  {
+    "id": "d4e5f6a7b8c9d0e1",
+    "name": "Jupiter Hotel",
+    "address": "800 E Burnside St, Portland, OR 97214",
+    "city": "Portland",
+    "coordinates": { "lat": 45.5232, "lng": -122.6587 },
+    "google_rating": 4.1,
+    "price_level": 2,
+    "wifi": {
+      "score": 82,
+      "avg_speed_mbps": 210,
+      "min_speed_mbps": 180,
+      "max_speed_mbps": 240,
+      "sentiment": "good",
+      "sentiment_score": 0.65,
+      "signal_count": 8,
+      "use_case_tags": ["remote-work", "hiker-friendly", "reliable"]
+    }
+  },
+  {
+    "id": "e5f6a7b8c9d0e1f2",
+    "name": "Crystal Hotel",
+    "address": "303 SW 12th Ave, Portland, OR 97205",
+    "city": "Portland",
+    "coordinates": { "lat": 45.5211, "lng": -122.6856 },
+    "google_rating": 4.0,
+    "price_level": 2,
+    "wifi": {
+      "score": 72,
+      "avg_speed_mbps": 175,
+      "min_speed_mbps": 90,
+      "max_speed_mbps": 200,
+      "sentiment": "good",
+      "sentiment_score": 0.5,
+      "signal_count": 5,
+      "use_case_tags": ["remote-work", "budget"]
+    }
+  },
+  {
+    "id": "f6a7b8c9d0e1f2a3",
+    "name": "Mark Spencer Hotel",
+    "address": "409 SW 11th Ave, Portland, OR 97205",
+    "city": "Portland",
+    "coordinates": { "lat": 45.5213, "lng": -122.6849 },
+    "google_rating": 4.0,
+    "price_level": 2,
+    "wifi": {
+      "score": 65,
+      "avg_speed_mbps": 145,
+      "min_speed_mbps": 100,
+      "max_speed_mbps": 180,
+      "sentiment": "acceptable",
+      "sentiment_score": 0.3,
+      "signal_count": 4,
+      "use_case_tags": ["remote-work", "hiker-friendly", "budget"]
+    }
+  },
+  {
+    "id": "a7b8c9d0e1f2a3b4",
+    "name": "Portland Marriott Downtown",
+    "address": "1401 SW Naito Pkwy, Portland, OR 97201",
+    "city": "Portland",
+    "coordinates": { "lat": 45.5126, "lng": -122.6738 },
+    "google_rating": 4.2,
+    "price_level": 3,
+    "wifi": {
+      "score": 58,
+      "avg_speed_mbps": 120,
+      "min_speed_mbps": 80,
+      "max_speed_mbps": 160,
+      "sentiment": "acceptable",
+      "sentiment_score": 0.2,
+      "signal_count": 6,
+      "use_case_tags": ["budget"]
+    }
+  },
+  {
+    "id": "b8c9d0e1f2a3b4c5",
+    "name": "HI Portland Hostel",
+    "address": "425 NW 18th Ave, Portland, OR 97209",
+    "city": "Portland",
+    "coordinates": { "lat": 45.5262, "lng": -122.6928 },
+    "google_rating": 4.3,
+    "price_level": 1,
+    "wifi": {
+      "score": 44,
+      "avg_speed_mbps": 85,
+      "min_speed_mbps": 40,
+      "max_speed_mbps": 110,
+      "sentiment": "acceptable",
+      "sentiment_score": 0.1,
+      "signal_count": 5,
+      "use_case_tags": ["hiker-friendly", "budget"]
+    }
+  },
+  {
+    "id": "c9d0e1f2a3b4c5d6",
+    "name": "Timberline Lodge",
+    "address": "27500 E Timberline Rd, OR 97028",
+    "city": "Government Camp",
+    "coordinates": { "lat": 45.3309, "lng": -121.7107 },
+    "google_rating": 4.4,
+    "price_level": 3,
+    "wifi": {
+      "score": 38,
+      "avg_speed_mbps": 45,
+      "min_speed_mbps": 20,
+      "max_speed_mbps": 70,
+      "sentiment": "poor",
+      "sentiment_score": -0.3,
+      "signal_count": 6,
+      "use_case_tags": ["hiker-friendly"]
+    }
+  },
+  {
+    "id": "d0e1f2a3b4c5d6e7",
+    "name": "Bridge of the Gods Motel",
+    "address": "630 WaNaPa St, Cascade Locks, OR 97014",
+    "city": "Cascade Locks",
+    "coordinates": { "lat": 45.6698, "lng": -121.8918 },
+    "google_rating": 3.8,
+    "price_level": 1,
+    "wifi": {
+      "score": 52,
+      "avg_speed_mbps": 95,
+      "min_speed_mbps": 60,
+      "max_speed_mbps": 120,
+      "sentiment": "acceptable",
+      "sentiment_score": 0.15,
+      "signal_count": 3,
+      "use_case_tags": ["hiker-friendly", "budget"]
+    }
+  }
+]
